@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "disscube"
-version = "0.6.0"
+version = "0.6.1"
 description = "Declarative spatial data cubes: describe sources, grid and derived variables in TOML; get a cataloged, reproducible cube."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -74,7 +74,7 @@ netcdf = [                  # CubeClient.export_netcdf()
     "h5py",
 ]
 dissmodel = [               # CubeClient.to_raster_backend(): hand-off to DisSModel models
-    "dissmodel>=0.6.0,<0.7.0",
+    "dissmodel>=0.6.0,<0.8.0",
 ]
 docs = [                    # documentation site (mkdocs.yml, .github/workflows/docs.yml)
     "mkdocs>=1.6,<2",       # MkDocs 2.0 drops the plugin/theme system Material relies on
